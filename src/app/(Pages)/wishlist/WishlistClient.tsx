@@ -1,6 +1,6 @@
 "use client";
 
-import { WishlistResponse, WishlistItem } from "@/app/_Interface/WishlistInterface";
+import { WishlistResponse   } from "@/app/_Interface/WishlistInterface";
 import { getWishlist, removeFromWishlist } from "@/app/_Componants/wishlistActions";
 import { useEffect, useState } from "react";
 import { Loader2, Heart } from "lucide-react";
